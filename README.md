@@ -7,6 +7,10 @@
 3. **轮 / 步 / 速率展示**：当 `launch.js` 统计服务提供 `turn` 字段时，自动以 `xx 轮 xx 步 · xx tok/s` 展示当前会话累计回合数与本回合模型请求步数（每轮重新计数；未改造的旧版 `zcode-soul` 自动回退兼容）。
 4. **零冲突命名空间**：使用独立的 DOM 与 `sessionStorage` 命名空间，可安全替代或与原版 `usage-panel-plus` 切换使用。
 
+## 效果演示
+
+![优雅会话用量指示效果演示](./docs/preview.png)
+
 ## 前置要求
 
 已安装 [zcode-soul](https://github.com/errorcode864/zcode-soul)（Windows）。
